@@ -1,4 +1,4 @@
-const API = "http://localhost:5000/api";
+const API = "http://3.110.87.221:5000/api";
 
 
 function register(){
